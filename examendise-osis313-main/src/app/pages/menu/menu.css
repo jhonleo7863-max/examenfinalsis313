@@ -1,0 +1,22 @@
+.menu{
+    padding: 15px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqhkUiHTDoAH-t-pkRA0LQbUfJdgLetnWQfA&s);
+    background-size: cover;
+    height: 100dvh;
+}
+h2{
+    color: #ddd;
+}
+ul{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 30px;
+}
+li{
+    text-decoration: none;
+    
+}
+li a{
+    color: #ccc;
+}

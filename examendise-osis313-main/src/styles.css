@@ -1,0 +1,64 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    background-color: transparent;
+}
+/* header */
+header{
+    display: flex;
+    justify-content: space-around;
+    height: 40px;
+    align-items: center;
+    background-color:  #66cc33;
+}
+h2{
+    color: #fff;
+}
+.header__nav{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+.header__nav a{
+    color: #fff;
+    text-decoration: none;
+}
+
+/* footer */
+footer{
+    display: flex;
+    background-color:  #336600;
+    color: #fff;
+    justify-content: space-between;
+    padding: 10px;
+    font-size: 8px;
+    padding: 10px 35px;
+}/* You can add global styles to this file, and also import other style files */
+body{
+    background-color: #ccff99;
+}
+
+/* styles.css */
+body {
+  background-color: white;
+  color: black;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark-mode {
+  background-color: #121212;
+  color: white;
+}
+
+button {
+  padding: 10px 15px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+body.dark-mode button {
+  background-color: #333;
+  color: white;
+}
